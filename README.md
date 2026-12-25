@@ -1,5 +1,7 @@
 # GrokVoice
 
+![GrokVoice for macOS](docs/grokvoice-banner.png)
+
 Hands-free **"Hey Grok"** wake word and global voice hotkey for the **Grok Bot** macOS desktop app.
 
 Runs 100% locally on your Mac using `whisper.cpp` (tiny.en, ~31 MB) — zero extra API calls, zero cloud audio streaming while idle, and works even if Apple Siri & Dictation are turned off.
